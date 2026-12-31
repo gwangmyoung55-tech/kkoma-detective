@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>꼬마탐정 하나 에셋 프롬프트</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font:10.5pt/1.6 'Noto Sans KR','WenQuanYi Zen Hei',sans-serif;color:#2a1f1d;margin:0}
+h1,h2,h3{font-family:'Jua','Noto Sans KR','WenQuanYi Zen Hei',sans-serif;font-weight:400;line-height:1.2}
+.cover{height:250mm;display:flex;flex-direction:column;justify-content:center;padding:0 10mm;background:linear-gradient(160deg,#1d2b55,#34508f 60%,#e9b44c);color:#fff;border-radius:6mm;page-break-after:always}
+.cover h1{font-size:40pt;margin:0 0 6mm}
+.cover p{font-size:13pt;margin:2mm 0;max-width:150mm}
+h2{font-size:20pt;color:#1d2b55;border-bottom:3px solid #e9b44c;padding-bottom:2mm;margin:0 0 4mm}
+h3{font-size:14pt;color:#c4473a;margin:6mm 0 2mm}
+.sec{page-break-before:always}
+.p{background:#f4f6fb;border:1px solid #c9d2e6;border-radius:3mm;padding:3mm 4mm;font:9.5pt/1.55 'DejaVu Sans Mono',monospace;white-space:pre-wrap;word-break:break-word;margin:2mm 0 3mm;page-break-inside:avoid}
+.ko{font-size:9.5pt;color:#5d4a44;margin:0 0 1mm}
+.tip{background:#fff6dc;border-radius:3mm;padding:3mm 4mm;margin:3mm 0;page-break-inside:avoid}
+table{width:100%;border-collapse:collapse;font-size:9.5pt;margin:2mm 0 4mm}
+th,td{border:1px solid #d6cfc4;padding:1.6mm 2mm;text-align:left;vertical-align:top}
+th{background:#1d2b55;color:#fff;font-weight:400}
+.k{page-break-inside:avoid}
+ol,ul{padding-left:6mm;margin:1mm 0 3mm}
+</style></head><body>
+
+<div class="cover">
+ <h1>꼬마탐정 하나<br>그림 에셋 프롬프트</h1>
+ <p>Gemini 이미지 생성용 프롬프트 모음</p>
+ <p>분위기: 일본 애니메이션풍 어린이 위인전 일러스트처럼 큰 눈, 부드러운 셀 채색, 따뜻한 빛과 반짝이는 금빛 입자</p>
+ <p>주인공: 탐정 모자와 트렌치코트를 입은 9살 여자 탐정 하나</p>
+ <p style="margin-top:10mm;font-size:11pt;opacity:.85">구성: 사용법 · 공통 스타일 문구 · 캐릭터 · 배경 · 아이템과 화면 요소 · 파일 체크리스트</p>
+</div>
+
+<section>
+<h2>1. 사용법 (꼭 먼저 읽어 주세요)</h2>
+<ol>
+ <li><b>프롬프트는 영어 그대로 복사해서 붙여 넣으세요.</b> 이미지 생성은 영어 프롬프트가 더 정확해요. 각 프롬프트 위에 한국어 설명을 달아 두었어요.</li>
+ <li><b>모든 프롬프트 앞에 "공통 스타일 문구"를 붙이세요.</b> 그래야 그림체가 통일돼요. (2장)</li>
+ <li><b>주인공 하나를 가장 먼저 만드세요.</b> 마음에 드는 하나 그림이 나오면 그 이미지를 저장해 두고, 다음 그림부터는 그 이미지를 <b>함께 첨부</b>하고 이렇게 덧붙이세요:
+  <div class="p">Use the attached image as the reference. Keep the exact same character design: same face, hair, hat, coat and colors.</div></li>
+ <li><b>캐릭터는 흰 배경으로</b> 만드세요. Gemini는 진짜 투명 배경(PNG)을 잘 못 만들어요. 흰 배경으로 받은 뒤 배경 제거 도구(예: remove.bg, 캔바)로 지우면 돼요. 못 지워도 괜찮아요. 저한테 주시면 제가 처리해 볼게요.</li>
+ <li><b>배경은 가로 16:9</b>, 캐릭터 얼굴(대화창용)은 <b>정사각형 1:1</b>로 요청하세요.</li>
+ <li>그림에 글자가 들어가면 깨지기 쉬워요. 그래서 프롬프트에 <b>"no text"</b>를 넣어 두었고, 글자는 게임에서 따로 얹을게요.</li>
+ <li>완성된 그림을 이 대화에 올려 주시면 게임에 바로 넣어 드릴게요. 파일 이름은 6장의 체크리스트를 따라 주시면 좋아요.</li>
+</ol>
+<div class="tip"><b>저작권 팁:</b> 특정 책이나 작가 이름을 프롬프트에 넣지 마세요(예: "나이팅게일 책 표지처럼"). 대신 아래처럼 <b>그림체의 특징</b>(큰 눈, 셀 채색, 반짝이는 빛)을 설명하면 비슷한 느낌의 <b>새로운 캐릭터</b>를 만들 수 있어요.</div>
+
+<h2 style="margin-top:8mm">2. 공통 스타일 문구 (모든 프롬프트 앞에 붙이기)</h2>
+<p class="ko">그림체, 색감, 빛 분위기를 정하는 문장이에요.</p>
+<div class="p">STYLE: Polished Japanese anime-style illustration for a children's picture book, ages 7-9. Clean confident line art, soft cel shading with gentle gradients, large expressive sparkling eyes with bright highlights, rosy cheeks, friendly cheerful expressions. Warm magical lighting with a soft golden glow, floating golden sparkles and light bokeh particles. Color palette: deep midnight blue and navy, warm gold and amber, coral red accents, creamy whites. High detail, crisp edges, vibrant but gentle colors. Wholesome, cozy, safe for young children.</div>
+<p class="ko">피해야 할 것 (프롬프트 끝에 붙이기)</p>
+<div class="p">AVOID: no text, no letters, no watermark, no logo, no signature, no photorealism, no 3D render, no scary or dark horror mood, no weapons, no blood, no extra fingers, no distorted hands.</div>
+</section>
+
+<section class="sec">
+<h2>3. 캐릭터</h2>
+
+<div class="k"><h3>3-1. 주인공 탐정 하나: 기준 디자인 (가장 먼저!)</h3>
+<p class="ko">9살 한국 여자아이 탐정. 산호색 탐정 모자(사냥모자) + 베이지 트렌치코트 + 돋보기. 전신 정면, 3/4 측면, 뒷모습을 한 장에.</p>
+<div class="p">[STYLE] Character design sheet of "Hana", a 9-year-old Korean girl detective. Shoulder-length soft brown bob hair with side bangs, big warm hazel-brown sparkling eyes, bright confident smile. She wears a coral-red deerstalker detective hat with a golden-yellow band and small ear flaps tied up, a camel-beige double-breasted trench coat with brown buttons and a belt tied at the waist, a coral-red scarf, a navy-blue pleated skirt, navy tights and red Mary Jane shoes. She holds a brass magnifying glass. A small brown leather notebook pouch on her belt. Full body, three views side by side: front view, three-quarter view, back view. Plain white background, even lighting, consistent proportions (about 4.5 heads tall, cute child proportions). [AVOID]</div></div>
+
+<div class="k"><h3>3-2. 하나 표정 모음 (대화창 얼굴용)</h3>
+<p class="ko">대화창에 쓰는 얼굴 그림이에요. 기준 이미지를 첨부하세요.</p>
+<div class="p">[STYLE] Use the attached image as the reference; keep the exact same character design. Expression sheet of Hana, head and shoulders, wearing her coral deerstalker hat and coral scarf. 6 expressions in a 3x2 grid, each in its own square: 1) happy big smile, 2) surprised with wide eyes and open mouth, 3) thinking with finger on chin and one eye squinting, 4) determined with a confident grin, 5) worried with small frown, 6) cheering with eyes closed and laughing. Plain white background, same size and framing in every square. [AVOID]</div></div>
+
+<div class="k"><h3>3-3. 하나 포즈 4종</h3>
+<p class="ko">한 장에 하나씩 만드는 걸 추천해요. 아래 문장에서 포즈 부분만 바꿔서 쓰세요.</p>
+<div class="p">[STYLE] Use the attached image as the reference; keep the exact same character design. Full-body illustration of Hana, POSE, plain white background. [AVOID]
+
+POSE options:
+A) looking through her brass magnifying glass, leaning forward curiously, one eye enlarged through the lens
+B) pointing forward dramatically with her right index finger, saying "It's you!", coat flapping, golden sparkles around her
+C) sitting and writing in her small brown detective notebook with a pencil, thinking
+D) jumping with joy, one fist in the air, holding a golden detective medal</div></div>
+
+<div class="k"><h3>3-4. 조수 고양이 콩이</h3>
+<div class="p">[STYLE] Character design of "Kong", a small cute orange tabby cat who is the detective's assistant. Round chubby body, cream-white belly and muzzle, orange stripes on forehead, big round sparkling amber eyes, pink nose, a tiny coral-red bow tie collar with a small golden bell. Three poses side by side: sitting and smiling, walking with tail up, paw raised as if giving a hint with a wink. Plain white background. [AVOID]</div></div>
+
+<div class="k"><h3>3-5. 민지 (사건 의뢰인, 301호)</h3>
+<div class="p">[STYLE] Character design of "Minji", a 9-year-old Korean girl, long straight black hair with bangs and a pink ribbon, wearing a pastel pink cardigan over a white dress with a small party hat for her birthday. Two images side by side: worried and teary-eyed, and happy and smiling. Full body, plain white background. [AVOID]</div></div>
+
+<div class="k"><h3>3-6. 용의자들 (사건 1)</h3>
+<p class="ko">한 장에 다 넣으면 얼굴이 섞일 수 있어요. 가능하면 한 명씩 따로 만드세요.</p>
+<div class="p">[STYLE] Character design of a 9-year-old Korean boy "Junho", short black hair under a blue baseball cap worn forward, cheerful toothy grin, blue hoodie, jeans, blue sneakers, holding a white cake box carefully. Full body, plain white background. [AVOID]</div>
+<div class="p">[STYLE] Character design of a 9-year-old Korean girl "Sua", dark brown hair in two round pigtails with purple hair ties, lavender sweater, white skirt, carrying a piano music bag with a musical note pattern. Gentle smile. Full body, plain white background. [AVOID]</div>
+<div class="p">[STYLE] Character design of a 9-year-old Korean boy "Minjae", messy black hair, round black-framed glasses, mint-green t-shirt and khaki shorts, holding a science book, shy smile. Full body, plain white background. [AVOID]</div>
+<div class="p">[STYLE] Character design of a kind middle-aged Korean apartment security guard, about 45 years old, navy uniform cap with a small gold emblem, navy uniform jacket, neat gray-brown mustache, warm gentle eyes and a friendly smile, holding a cup of tea. Full body, plain white background. [AVOID]</div>
+<div class="p">[STYLE] Character design of "Mungchi", a fluffy small beige puppy with floppy brown ears, a light brown patch over one eye, tongue out happily, red collar. Sitting pose, plain white background. [AVOID]</div></div>
+
+<div class="k"><h3>3-7. 수수께끼의 별 탐정 (실루엣)</h3>
+<p class="ko">정체를 숨긴 모습이에요. 정체가 경비 아저씨라는 게 너무 티 나지 않도록 실루엣으로만!</p>
+<div class="p">[STYLE] A mysterious figure in silhouette standing under a streetlamp at night, wearing a long coat and a brimmed hat, face hidden in shadow, holding a letter sealed with a golden star. Deep midnight blue night sky full of twinkling stars and golden sparkles, gentle and magical, not scary. 1:1 square. [AVOID]</div></div>
+
+<div class="k"><h3>3-8. 30년 전 아이들 (최종 사건 회상 장면)</h3>
+<div class="p">[STYLE] Nostalgic warm sepia-toned memory scene: four 9-year-old Korean children from the 1990s (one boy wearing a small navy cap, others in simple retro clothes) burying a round metal time capsule under a big zelkova tree in a school backyard at sunset, smiling and holding shovels. Soft golden light, sparkles drifting, dreamy vignette edges. 16:9. [AVOID]</div></div>
+</section>
+
+<section class="sec">
+<h2>4. 배경 (모두 16:9 가로, 사람 없이)</h2>
+<p class="ko">게임 화면 뒤에 깔리는 그림이에요. 단서를 누르는 장소가 정해져 있으니, 물건 위치 설명을 지켜 주세요.</p>
+
+<div class="k"><h3>4-1. 처음 화면 (타이틀)</h3>
+<div class="p">[STYLE] Wide scenic background of a cozy Korean apartment complex at golden hour turning into twilight: tall cream-colored apartment building with warm lit windows, a small playground and green trees in front, a school building with a clock tower far in the distance, deep blue sky with first stars, floating golden sparkles. Empty space on the right third of the image for a title. No people. 16:9. [AVOID]</div></div>
+
+<div class="k"><h3>4-2. 사건 1: 아파트 3층 복도</h3>
+<div class="p">[STYLE] Interior background, straight-on side view of a bright clean Korean apartment 3rd floor hallway in the afternoon. From left to right: a window showing blue sky; a warm wooden front door (unit 301) decorated with a small colorful birthday bunting; a white intercom panel on the wall; a low white shoe cabinet with a small torn paper note sticking out from under it; a potted green plant in a coral pot; a light blue front door (unit 302); a silver elevator with a small digital floor display above it. Mint-green walls, warm beige floor tiles, a green door mat in front of door 301 with a little smear of white cream. A faint trail of small cream-colored sneaker footprints leads from the mat toward the elevator. Soft sunlight, gentle sparkles in the air. No people, no text or numbers. 16:9. [AVOID]</div></div>
+
+<div class="k"><h3>4-3. 사건 2: 아파트 놀이터</h3>
+<div class="p">[STYLE] Background of a cheerful apartment playground on a sunny morning: a coral-red slide, a blue swing set, a sandbox with small footprints, a seesaw, wooden benches, a tall tree casting a long shadow, a soccer ball half-hidden behind a bush, apartment buildings behind. Long morning shadows, golden light, light sparkles. No people. 16:9. [AVOID]</div></div>
+
+<div class="k"><h3>4-4. 사건 3: 초등학교 교실</h3>
+<div class="p">[STYLE] Background of a bright Korean elementary school classroom: rows of small wooden desks and chairs, a green chalkboard, a wall clock, a class timetable chart on the wall, a goldfish tank on a shelf by the window (the tank is empty with a little water splashed beside it), children's drawings pinned on a bulletin board, sunlight streaming through the windows with floating dust sparkles. No people, no readable text. 16:9. [AVOID]</div></div>
+
+<div class="k"><h3>4-5. 최종 사건: 학교 뒤뜰 큰 나무</h3>
+<div class="p">[STYLE] Magical background of a school backyard at sunset: a huge old zelkova tree in the center with wide spreading branches, a small flower bed, a wooden bench, a patch of soft dirt at the base of the tree glowing faintly golden as if something is buried there. Sky gradient from deep blue to warm orange, fireflies and golden sparkles floating. No people. 16:9. [AVOID]</div></div>
+</section>
+
+<section class="sec">
+<h2>5. 아이템과 화면 요소</h2>
+<p class="ko">흰 배경, 정사각형 1:1로 하나씩 만드는 걸 추천해요.</p>
+
+<div class="k"><h3>5-1. 별 탐정의 편지</h3>
+<div class="p">[STYLE] Game item illustration: a cream-colored envelope with a shiny golden star wax seal, slightly glowing, surrounded by tiny sparkles. Centered, plain white background, 1:1. [AVOID]</div></div>
+
+<div class="k"><h3>5-2. 보물 지도 조각 (3장)</h3>
+<p class="ko">세 조각을 이으면 하나의 지도가 되도록, 전체 지도를 먼저 만들고 제가 세 조각으로 잘라도 돼요.</p>
+<div class="p">[STYLE] Game item illustration: a hand-drawn treasure map on old parchment paper, cute children's style. It shows three areas from left to right connected by a red dotted path: an apartment building, a playground with a slide and swing, and a school with a big tree marked with a red X. Small doodles of stars, a compass rose in the corner. Torn edges. Wide 3:1 format on plain white background. [AVOID]</div></div>
+
+<div class="k"><h3>5-3. 탐정 도구 세트</h3>
+<div class="p">[STYLE] Game icon set of detective tools for kids, 6 items in a 3x2 grid, each centered in its own square with the same size: brass magnifying glass, brown leather detective notebook with a pencil, a yellow wooden ruler, a round analog wall clock, a cream-colored footprint, a golden key. Soft shading, thick clean outlines, plain white background. [AVOID]</div></div>
+
+<div class="k"><h3>5-4. 탐정 배지와 별</h3>
+<div class="p">[STYLE] Game reward icons: a shiny gold detective medal with a magnifying glass emblem and a blue-and-coral ribbon, plus three gold stars with sparkles. Plain white background, 1:1. [AVOID]</div></div>
+
+<div class="k"><h3>5-5. 타임캡슐 (최종 보물)</h3>
+<div class="p">[STYLE] Game item illustration: a round silver metal time capsule with a little bit of dirt on it, partly opened, glowing warm golden light spilling out, inside are old photos, a friendship bracelet, handwritten letters and a small toy. Magical sparkles. Plain white background, 1:1. [AVOID]</div></div>
+
+<div class="k"><h3>5-6. 게임 대표 이미지 (포스터)</h3>
+<div class="p">[STYLE] Use the attached image as the reference for Hana. Key art poster: Hana the girl detective holding up her glowing brass magnifying glass, her orange cat assistant Kong on her shoulder, standing in front of a twilight Korean apartment complex with a playground and a distant school. A torn treasure map and a star-sealed letter float beside her. Deep blue night sky full of golden sparkles, warm glow from the magnifying glass lighting her face. Leave empty space at the top for a title. 3:4 vertical. [AVOID]</div></div>
+</section>
+
+<section class="sec">
+<h2>6. 파일 체크리스트</h2>
+<p class="ko">만든 그림은 이 이름으로 저장해서 올려 주시면 게임에 넣기 쉬워요. ★는 사건 1에 먼저 필요한 것이에요.</p>
+<table>
+<tr><th>파일 이름</th><th>내용</th><th>비율</th><th>프롬프트</th></tr>
+<tr><td>★ hana_sheet.png</td><td>하나 기준 디자인</td><td>가로</td><td>3-1</td></tr>
+<tr><td>★ hana_faces.png</td><td>하나 표정 6종</td><td>가로</td><td>3-2</td></tr>
+<tr><td>★ hana_pose_a~d.png</td><td>하나 포즈 4종</td><td>세로</td><td>3-3</td></tr>
+<tr><td>★ kong.png</td><td>고양이 콩이</td><td>가로</td><td>3-4</td></tr>
+<tr><td>★ minji.png</td><td>민지</td><td>가로</td><td>3-5</td></tr>
+<tr><td>★ junho / sua / minjae / guard / mungchi.png</td><td>용의자 5명</td><td>세로</td><td>3-6</td></tr>
+<tr><td>★ star_detective.png</td><td>별 탐정 실루엣</td><td>1:1</td><td>3-7</td></tr>
+<tr><td>★ bg_title.png</td><td>처음 화면 배경</td><td>16:9</td><td>4-1</td></tr>
+<tr><td>★ bg_hallway.png</td><td>아파트 복도</td><td>16:9</td><td>4-2</td></tr>
+<tr><td>★ letter.png</td><td>별 탐정 편지</td><td>1:1</td><td>5-1</td></tr>
+<tr><td>★ map.png</td><td>보물 지도</td><td>3:1</td><td>5-2</td></tr>
+<tr><td>★ tools.png, medal.png</td><td>도구 아이콘, 배지</td><td>1:1</td><td>5-3, 5-4</td></tr>
+<tr><td>bg_playground.png</td><td>놀이터 (사건 2)</td><td>16:9</td><td>4-3</td></tr>
+<tr><td>bg_classroom.png</td><td>교실 (사건 3)</td><td>16:9</td><td>4-4</td></tr>
+<tr><td>bg_tree.png, memory.png</td><td>큰 나무, 30년 전 회상</td><td>16:9</td><td>4-5, 3-8</td></tr>
+<tr><td>capsule.png, poster.png</td><td>타임캡슐, 대표 이미지</td><td>1:1, 3:4</td><td>5-5, 5-6</td></tr>
+</table>
+<div class="tip"><b>순서 추천:</b> 하나 기준 디자인(3-1) → 마음에 들 때까지 여러 번 다시 만들기 → 표정과 포즈(3-2, 3-3) → 복도 배경(4-2) → 나머지 순서로 만들어 보세요. 그림이 몇 장만 모여도 먼저 보내 주시면 게임에 하나씩 넣어 볼게요!</div>
+</section>
+</body></html>

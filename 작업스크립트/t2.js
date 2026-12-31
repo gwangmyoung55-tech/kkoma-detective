@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1024,height:768}});
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));
+await p.goto('file:///home/user/detective-game/index.html');await p.waitForTimeout(400);
+await p.screenshot({path:'1title.png'});
+await p.click('#c1');await p.click('#nextBtn');await p.screenshot({path:'0letter.png'});
+for(let i=0;i<4;i++)await p.click('#nextBtn');
+for(let i=0;i<5;i++)await p.click('#nextBtn');
+const h=async k=>p.click(`#scene .hot[data-k=${k}] .hit`,{force:true});
+await h('foot');await p.click('.opt[data-i="1"]');await p.click('#fbGo');await p.click('.scard[data-id=guard]');await p.click('.scard[data-id=mungchi]');await p.click('#okBtn');await p.click('#fbGo');
+await h('clock');await p.click('.opt[data-i="2"]');await p.click('#fbGo');await p.click('.scard[data-id=sua]');await p.click('#okBtn');await p.click('#fbGo');
+await h('elev');await p.click('.opt[data-i="0"]');await p.click('#fbGo');await p.click('.scard[data-id=minjae]');await p.click('#okBtn');await p.click('#fbGo');
+for(let i=0;i<3;i++)await p.click('#nextBtn');
+await p.click('#accBtn',{force:true});await p.click('.scard[data-id=junho]');await p.click('.opt[data-i="1"]');await p.click('#fbGo');
+let n=0;while(await p.isVisible('#nextBtn')&&await p.isVisible('#game')){await p.click('#nextBtn');n++}
+console.log('end lines',n);
+await p.screenshot({path:'7end.png',fullPage:true});
+await p.click('#toTitleBtn');await p.waitForTimeout(200);await p.screenshot({path:'9title.png'});
+await p.click('#c1');console.log('replay starts with:',await p.textContent('#tText'));
+console.log('errors',errs);await b.close();})();

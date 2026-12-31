@@ -1,0 +1,30 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();
+for(const [W,H,tag] of [[1024,768,'L'],[768,1024,'P']]){
+const p=await b.newPage({viewport:{width:W,height:H}});p.setDefaultTimeout(8000);
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));p.on('requestfailed',r=>errs.push('FAIL '+r.url()));
+await p.addInitScript(()=>{if(!sessionStorage.x){sessionStorage.x=1;const s=[1,2,3,4,5,6,7,8,9,10,11,12],st={};s.forEach(i=>st[i]=3);localStorage.setItem('kkoma-detective-v1',JSON.stringify({solved:s,stars:st,auto:false,ch:4}))}});
+await p.goto('file:///home/user/detective-game/index.html');await p.waitForTimeout(700);
+const snap=async n=>{await p.waitForTimeout(400);await p.screenshot({path:`/tmp/claude-0/s/081042030113/scratchpad/c13/${tag}_${n}.png`})};
+let shot=0;const talkAll=async(caps)=>{let i=0;while(await p.isVisible('#actors')&&!(await p.isVisible('#modal.on'))){if(caps&&caps.includes(i))await snap('t'+(shot++));await p.click('#nextBtn');i++}return i};
+const h=async k=>p.click(`#scene .hot[data-k=${k}] .hit`,{force:true});
+await snap('title');await p.click('#cases4 .case[data-c="13"]');
+console.log(tag,'pro+intro',await talkAll([0,1,3,6,8,11]));
+await snap('explore');
+await h('scarf');await p.waitForTimeout(300);await talkAll();
+await h('prints');await snap('pz_prints');await p.click('.opt[data-i="1"]');await p.click('#fbGo');console.log(tag,'prints wait',await talkAll());
+await h('clock');await snap('pz_clock');await p.click('.opt[data-i="1"]');await p.click('#fbGo');await talkAll();
+await h('ruler');await p.click('.opt[data-i="0"]');await p.click('#fbGo');await talkAll();
+await h('boots');await snap('pz_boots');await p.click('.opt[data-i="1"]');await p.click('#fbGo');await snap('combo');
+await p.click('.scard[data-id=junho]');await p.click('.scard[data-id=rina]');await p.click('#okBtn');await p.click('#fbGo');await talkAll();
+await h('photo');await snap('pz_photo');await p.click('.opt[data-i="0"]');await p.click('#fbGo');console.log(tag,'photo+ready',await talkAll());
+await snap('ready');
+await p.click('#accBtn',{force:true});await snap('order');
+await p.click('.obtn[data-t="1"]');await p.click('.obtn[data-t="0"]');await p.click('.obtn[data-t="2"]');await snap('order_wrong');await p.waitForTimeout(1100);
+await p.click('.trail[data-t="0"]',{force:true});await p.click('.obtn[data-t="1"]');await p.click('.obtn[data-t="2"]');await snap('order_ok');await p.click('#fbGo');
+await snap('ask');await p.click('.scard[data-id=minjae]');await p.click('.scard[data-id=eunchan]');await p.click('#fbGo');
+await snap('rebut');await p.click('.ev[data-k=boots]');await p.click('.ev[data-k=photo]');await snap('rebut_ok');await p.click('#fbGo');
+console.log(tag,'end',await talkAll([0,3,7]));
+await snap('end');await p.click('#toTitleBtn');await snap('title2');
+console.log(tag,'errors',errs);await p.close()}
+await b.close()})();

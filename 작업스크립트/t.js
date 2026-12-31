@@ -1,0 +1,22 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1024,height:768}});
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));
+await p.goto('file:///home/user/detective-game/index.html');await p.waitForTimeout(500);
+await p.screenshot({path:'1title.png'});
+await p.click('#c1');await p.click('#nextBtn');await p.screenshot({path:'0letter.png'});for(let i=0;i<4;i++)await p.click('#nextBtn');for(let i=0;i<5;i++)await p.click('#nextBtn');
+await p.screenshot({path:'2scene.png'});
+// foot
+await p.click('#scene .hot[data-k=foot] .hit',{force:true});await p.screenshot({path:'3foot.png'});
+await p.click('.opt[data-i="1"]');await p.click('#fbGo');
+await p.screenshot({path:'4elim.png'});
+await p.click('.scard[data-id=guard]');await p.click('.scard[data-id=mungchi]');await p.click('#okBtn');await p.click('#fbGo');
+await p.click('#scene .hot[data-k=clock] .hit',{force:true});await p.screenshot({path:'5clock.png'});
+await p.click('.opt[data-i="2"]');await p.click('#fbGo');await p.click('.scard[data-id=sua]');await p.click('#okBtn');await p.click('#fbGo');
+await p.click('#scene .hot[data-k=elev] .hit',{force:true});await p.screenshot({path:'6elev.png'});
+await p.click('.opt[data-i="0"]');await p.click('#fbGo');await p.click('.scard[data-id=minjae]');await p.click('#okBtn');await p.click('#fbGo');
+for(let i=0;i<3;i++)await p.click('#nextBtn');
+await p.click('#accBtn',{force:true});await p.click('.scard[data-id=junho]');await p.click('.opt[data-i="1"]');await p.click('#fbGo');
+for(let i=0;i<10;i++)await p.click('#nextBtn');
+await p.screenshot({path:'7end.png',fullPage:true});await p.setViewportSize({width:1024,height:768});await p.click('#toTitleBtn');await p.screenshot({path:'9title.png'});await p.click('#c1');
+await p.setViewportSize({width:768,height:1024});await p.click('#toTitleBtn');await p.screenshot({path:'8portrait.png'});
+console.log('errors',errs);await b.close();})();

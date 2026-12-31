@@ -1,0 +1,25 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1024,height:768}});
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));p.on('requestfailed',r=>errs.push('FAIL '+r.url()));
+await p.goto('file:///home/user/detective-game/index.html');await p.waitForTimeout(900);
+await p.screenshot({path:'a1title.png'});
+await p.click('#c1');await p.waitForTimeout(500);await p.screenshot({path:'a2letter.png'});
+for(let i=0;i<5;i++)await p.click('#nextBtn');
+await p.screenshot({path:'a3intro.png'});
+for(let i=0;i<5;i++)await p.click('#nextBtn');
+await p.waitForTimeout(300);await p.screenshot({path:'a4scene.png'});
+const h=async k=>p.click(`#scene .hot[data-k=${k}] .hit`,{force:true});
+await h('foot');await p.waitForTimeout(300);await p.screenshot({path:'a5foot.png'});
+await p.click('.opt[data-i="1"]');await p.click('#fbGo');await p.click('.scard[data-id=guard]');await p.click('.scard[data-id=mungchi]');await p.click('#okBtn');await p.click('#fbGo');
+await h('clock');await p.click('.opt[data-i="2"]');await p.click('#fbGo');await p.click('.scard[data-id=sua]');await p.click('#okBtn');await p.click('#fbGo');
+await h('elev');await p.click('.opt[data-i="0"]');await p.click('#fbGo');await p.click('.scard[data-id=minjae]');await p.click('#okBtn');await p.click('#fbGo');
+for(let i=0;i<3;i++)await p.click('#nextBtn');
+await p.click('#noteBtn');await p.waitForTimeout(300);await p.screenshot({path:'a6note.png'});await p.click('#closeBtn');
+await p.click('#accBtn',{force:true});await p.click('.scard[data-id=junho]');await p.click('.opt[data-i="1"]');await p.click('#fbGo');
+await p.waitForTimeout(500);await p.screenshot({path:'a7point.png'});
+while(await p.isVisible('#game')){await p.click('#nextBtn')}
+await p.waitForTimeout(400);await p.screenshot({path:'a8end.png'});
+await p.click('#toTitleBtn');await p.waitForTimeout(300);await p.screenshot({path:'a9title.png'});
+await p.setViewportSize({width:768,height:1024});await p.waitForTimeout(300);await p.screenshot({path:'b1portrait.png'});
+await p.click('#c1');await p.waitForTimeout(300);await p.screenshot({path:'b2portraitgame.png'});
+console.log('errors',errs);await b.close();})();

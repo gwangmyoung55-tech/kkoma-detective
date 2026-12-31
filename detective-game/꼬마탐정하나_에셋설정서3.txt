@@ -1,0 +1,189 @@
+﻿꼬마탐정 하나
+에셋 설정서 3
+챕터 2 「별 탐정의 잃어버린 친구들」에 필요한 그림 목록과 Gemini 프롬프트
+타임캡슐 속 쪽지 "30년 뒤, 우리 넷이 꼭 다시 모이자 — 별 탐정단 1기". 하나와 콩이가 빵집, 도서관, 문구점 사건을 풀며 찢어진 옛날 사진 조각을 모으고, 경비 아저씨의 옛 친구들을 찾아 줘요.
+구성: 사용법 · 공통 스타일 문구 · 옛날 사진 · 사건 5 · 사건 6 · 사건 7 · 최종 사건 2 · 체크리스트
+
+==== 1. 사용법
+
+- 모든 프롬프트의 [STYLE] 자리에 공통 스타일 문구를, [AVOID] 자리에 피해야 할 것 문구를 넣어 주세요. 앞의 설정서들과 같은 문구라서 그림체가 그대로 이어져요.
+
+- 이미 있는 캐릭터는 꼭 기존 그림을 첨부하세요. 각 항목의 "함께 첨부할 그림"에 적어 두었어요.
+
+- 새 캐릭터 세 명(빵집·사서·문구점)은 전신 그림을 먼저 만들고, 마음에 드는 그림을 첨부해서 얼굴 그림을 만들어 주세요.
+
+- 캐릭터와 물건은 흰 배경으로 받아 주세요. 배경은 제가 지울게요.
+
+- 캐릭터 전신은 세로, 얼굴은 정사각형 1:1, 배경(bg_)과 장면 그림(cg_)은 가로 16:9로 요청하세요.
+
+- 배경 그림은 물건 순서가 중요해요. 프롬프트에 "왼쪽부터" 적힌 순서대로 나와야 반짝이 단서를 그 위에 올릴 수 있어요. 순서가 많이 다르면 한 번 더 만들어 주세요.
+
+- "필수"부터 만들어 주세요. "있으면 좋음"은 없어도 게임은 잘 돌아가요.
+
+- 다 만든 그림은 이 대화에 올려 주세요. 파일 이름은 몰라도 괜찮아요. 제가 보고 맞춰 넣을게요.
+
+새로 만들 필요 없는 그림: 하나, 콩이, 민지, 준호, 수아, 민재, 뭉치, 경비 아저씨, 윤 선생님 그림은 모두 그대로 써요.
+
+==== 2. 공통 스타일 문구 (1·2번 설정서와 같아요)
+
+[STYLE] 자리에 넣는 문장
+STYLE: Polished Japanese anime-style illustration for a children's picture book, ages 7-9. Clean confident line art, soft cel shading with gentle gradients, large expressive sparkling eyes with bright highlights, rosy cheeks, friendly cheerful expressions. Warm magical lighting with a soft golden glow, floating golden sparkles and light bokeh particles. Color palette: deep midnight blue and navy, warm gold and amber, coral red accents, creamy whites. High detail, crisp edges, vibrant but gentle colors. Wholesome, cozy, safe for young children.
+
+[AVOID] 자리에 넣는 문장
+AVOID: no text, no letters, no watermark, no logo, no signature, no photorealism, no 3D render, no scary or dark horror mood, no weapons, no blood, no extra fingers, no distorted hands.
+
+이야기 설정 메모: 세 사장님은 모두 39살, 경비 아저씨와 같은 나이예요. 30년 전 사진 속 아이가 지닌 별 물건을 어른이 된 지금도 지니고 있어서, 최종 사건에서 하나가 사진과 어른들을 맞춰 정체를 알아내요. 그래서 별 머리핀, 별 책갈피, 별 열쇠고리는 사진과 캐릭터 그림 모두에서 잘 보여야 해요.
+
+==== 3. 공통 · 별 탐정단 1기 옛날 사진
+챕터 2를 꿰뚫는 핵심 그림이에요. 30년 전 별 탐정단 1기 네 친구가 함께 찍은 사진이에요. 한 장만 만들어 주시면 제가 네 조각으로 찢어진 모양으로 잘라서 사건마다 한 조각씩 나오게 할게요. 아이들이 지닌 별 물건(머리핀, 책갈피, 열쇠고리)이 최종 사건의 결정적 단서라서 잘 보이게 그려 주세요.
+
+■ 3-1. 별 탐정단 1기 단체 사진 (1996년) 필수
+가로로 나란히 선 아홉 살 아이 넷. 왼쪽부터 ① 별 배지를 단 남자아이(어린 경비 아저씨) ② 금빛 별 머리핀을 꽂은 단발 여자아이 ③ 동그란 안경을 쓰고 별 책갈피가 꽂힌 책을 든 남자아이 ④ 곱슬머리에 가방에 별 열쇠고리를 단 여자아이. 네 명이 서로 겹치지 않게 간격을 두어야 잘 자를 수 있어요.
+함께 첨부할 그림: 어린 경비 아저씨가 나오는 옛날 회상 그림(memory_old.jpg) — 제가 앞에서 받은 그림이에요
+[STYLE] Use the attached image as the reference. Keep the exact same character design: same face, hair, clothes and colors. Old faded 1996 photograph, warm sepia tones with soft vignette and slightly worn white border. Four 9-year-old Korean children standing side by side with clear space between each child, in front of a newly built apartment building and a young sapling, smiling at the camera, full body. From left to right: (1) the boy from the attached image with short black hair and a striped t-shirt, wearing a toy star-shaped detective badge on his chest; (2) a girl with a short bob haircut and a shiny gold star hairpin, holding a paper bag of cookies; (3) a boy with round glasses holding a picture book with a star-shaped bookmark sticking out; (4) a girl with curly shoulder-length hair wearing a small backpack with a gold star keychain hanging from it, holding colored paper. The four star items are clearly visible. Horizontal 16:9. [AVOID]
+파일 이름: photo_old.png
+
+■ 3-2. 챕터 2 표지 그림 있으면 좋음
+첫 화면에서 챕터 2를 고를 때 보여 줄 그림. 없으면 지금 표지를 그대로 써요.
+함께 첨부할 그림: 하나 전신 그림, 콩이 그림
+[STYLE] Use the attached images as references for the characters. Hana the girl detective holding a torn piece of an old sepia photograph up to her magnifying glass, Kong the orange cat peeking over her shoulder, standing on a neighborhood street at dusk with a bakery, a library and a stationery shop with glowing windows behind her, paper star lanterns hanging above the street. Empty space on the right third for a title. 16:9 horizontal. [AVOID]
+파일 이름: bg_title2.png
+
+==== 4. 사건 5 · 사라진 별 쿠키 (동네 빵집)
+빵집 사장님이 축제에 낼 금빛 별 쿠키를 구웠는데 아침에 보니 몇 개가 사라졌어요. 범인은 반짝이는 것을 좋아하는 까치! 창밖 나무 위 까치 둥지에서 쿠키와 사진 조각 1이 나와요. 학습: 돈 계산(100원·500원), 받아내림 뺄셈.
+
+■ 5-1. 빵집 배경 필수
+단서 자리가 정해져 있어요. 왼쪽부터 순서대로 들어가야 반짝이 단서를 그 위에 올릴 수 있어요.
+[STYLE] Interior background, straight-on view of a cozy small Korean neighborhood bakery on a bright morning. From left to right: an open window with a leafy tree branch outside and a single black-and-white bird feather on the windowsill; a glass display case full of breads, with one tray in the middle completely empty except for crumbs and golden sugar sprinkles; a wooden counter with a cash register, a small dish of silver and gold coins and a curled paper receipt; a round wall clock above the counter; a big brick oven with a warm orange glow; a small round cafe table with two chairs. A trail of cookie crumbs on the floor leads toward the window. Cream walls, mint green accents, warm wood. Soft sunlight, gentle sparkles. No people, no text or numbers. 16:9. [AVOID]
+파일 이름: bg_bakery.png
+
+■ 5-2. 빵집 사장님 (새 캐릭터) 필수
+다정하고 밝은 39살 여자 사장님. 별 탐정단 1기 ②번 친구예요. 사진 속 아이처럼 금빛 별 머리핀을 지금도 꽂고 있어요.
+[STYLE] Character design of a cheerful Korean bakery owner "Ms. Oh", woman about 39 years old, short wavy bob haircut with a shiny gold star hairpin on one side, cream apron dusted with flour over a mint green shirt with rolled-up sleeves, holding a tray of golden star-shaped cookies, warm friendly smile. Full body, plain white background. [AVOID]
+파일 이름: fb_baker.png
+
+■ 5-3. 빵집 사장님 얼굴 (기본 + 깜짝) 필수
+대화창 얼굴 두 가지. 한 장에 나란히 그려도 돼요.
+함께 첨부할 그림: 5-2 빵집 사장님 그림
+[STYLE] Use the attached image as the reference. Keep the exact same character design: same face, hair, clothes and colors. Two square 1:1 face-and-shoulders portraits of Ms. Oh the baker side by side: (1) warm smile, (2) surprised with wide eyes and a hand over her mouth. Plain white background. [AVOID]
+파일 이름: av_baker.png, av_baker_surprised.png
+
+■ 5-4. 범인 까치 필수
+별 쿠키를 부리에 물고 있는 귀여운 까치. 무섭지 않게!
+[STYLE] A cute round Korean magpie bird with glossy black and white feathers and a blue-green sheen on its wings, big sparkling eyes, holding a golden star-shaped cookie in its beak, standing proudly with one foot forward. Full body, plain white background. [AVOID]
+파일 이름: fb_magpie.png
+
+■ 5-5. 까치 둥지에서 찾은 쿠키와 사진 조각 있으면 좋음
+"찾았다!" 하는 순간에 크게 보여 줄 장면.
+[STYLE] Close-up scene of a magpie nest made of twigs in a leafy tree branch outside a bakery window, morning sunlight. Inside the nest: three golden star-shaped cookies, a shiny bottle cap, a ribbon, and a torn piece of an old sepia photograph. Golden light rays and sparkles. No characters. 16:9 horizontal. [AVOID]
+파일 이름: cg_nest.png
+
+■ 5-6. 빵집 단서 물건 모음 필수
+한 장에 따로따로 떨어지게 그려 주세요. 제가 하나씩 잘라 쓸게요.
+[STYLE] Item sheet on a plain white background, six separate objects with space between them: (1) one golden star-shaped butter cookie with sugar sprinkles, (2) a single black-and-white magpie feather with a blue sheen, (3) an empty metal baking tray with crumbs, (4) a small dish of coins, (5) a curled blank paper receipt, (6) a paper bag with a star sticker. Same lighting and style for all. [AVOID]
+파일 이름: items_bakery.png
+
+==== 5. 사건 6 · 뒤죽박죽 책장 (구립 도서관)
+하룻밤 새 어린이 책장의 책 순서가 뒤섞이고, 축제 때 읽어 줄 별자리 그림책이 사라졌어요. 대출 기록 표와 책 번호의 규칙을 풀어 범인을 찾고, 그림책 속에서 사진 조각 2가 나와요. 학습: 표와 그래프, 규칙 찾기.
+
+■ 6-1. 도서관 어린이 코너 배경 필수
+왼쪽부터 순서대로 들어가야 해요.
+[STYLE] Interior background, straight-on view of a bright small Korean public library children's corner in the afternoon. From left to right: a tall wooden bookshelf with colorful picture books in messy mixed-up order, some upside down, and one clear empty gap on the middle shelf; a small wooden step ladder; a blue book return box; a librarian desk with a computer, a rubber stamp and a stack of small borrowing cards; a reading nook by a big arched window with round beanbag cushions and a purple hair tie lying on one cushion; a globe on a small round table; a cork bulletin board with blank colorful posters. Warm wood, soft green and sky blue colors, sunlight beams with floating dust sparkles. No people, no text or numbers. 16:9. [AVOID]
+파일 이름: bg_library.png
+
+■ 6-2. 사서 선생님 (새 캐릭터) 필수
+차분하고 다정한 39살 남자 사서 선생님. 별 탐정단 1기 ③번 친구예요. 사진 속 아이처럼 동그란 안경을 쓰고, 들고 있는 책에 별 책갈피가 꽂혀 있어요.
+[STYLE] Character design of a gentle Korean librarian "Mr. Kang", man about 39 years old, neat short black hair, round black-framed glasses, navy blue cardigan over a light blue shirt, beige trousers, a name badge on a lanyard, holding a stack of picture books with a gold star-shaped bookmark sticking out of the top book, kind calm smile. Full body, plain white background. [AVOID]
+파일 이름: fb_librarian.png
+
+■ 6-3. 사서 선생님 얼굴 (기본 + 걱정) 필수
+대화창 얼굴 두 가지.
+함께 첨부할 그림: 6-2 사서 선생님 그림
+[STYLE] Use the attached image as the reference. Keep the exact same character design: same face, hair, clothes and colors. Two square 1:1 face-and-shoulders portraits of Mr. Kang the librarian side by side: (1) kind calm smile, (2) worried expression scratching his head. Plain white background. [AVOID]
+파일 이름: av_librarian.png, av_librarian_worried.png
+
+■ 6-4. 도서관 단서 물건 모음 필수
+한 장에 따로따로.
+[STYLE] Item sheet on a plain white background, six separate objects with space between them: (1) a navy blue picture book about constellations with golden stars and a crescent moon on the cover, (2) a gold star-shaped bookmark, (3) a blank library borrowing card with an empty grid, (4) a purple hair tie, (5) a small wooden step ladder, (6) a rubber date stamp. Same lighting and style for all. [AVOID]
+파일 이름: items_library.png
+
+■ 6-5. 별자리 그림책을 펼친 장면 있으면 좋음
+사라진 책을 찾아 펼쳤을 때 사진 조각이 끼워져 있는 장면.
+[STYLE] Close-up of an open children's picture book about constellations lying on a library table, the pages showing a deep blue night sky with gold connected star dots, and a torn piece of an old sepia photograph tucked between the pages. Warm lamp light and sparkles. No characters. 16:9 horizontal. [AVOID]
+파일 이름: cg_starbook.png
+
+==== 6. 사건 7 · 반쪽 별 모빌 (시장 문구점)
+문구점 사장님이 축제 입구에 걸 커다란 색종이 별 모빌을 만들었는데, 아침에 보니 반쪽이 사라졌어요. 남은 조각을 똑같이 나누고 분수를 생각하며 범인을 찾아요. 모빌 반쪽 뒤에 사진 조각 3이 붙어 있어요. 학습: 분수 기초(1/2, 1/4), 똑같이 나누기.
+
+■ 7-1. 문구점 배경 필수
+왼쪽부터 순서대로 들어가야 해요.
+[STYLE] Interior background, straight-on view of a cheerful small Korean stationery shop in a traditional market on a sunny morning. From left to right: wooden shelves with neat rainbow stacks of origami paper; a wall rack of scissors, glue sticks and tape rolls; a wooden counter with a small cash box, and above it a large hanging mobile made of folded paper stars where the whole right half is missing and only loose strings hang; a basket of colorful ribbons and yarn; a window showing the busy market street outside; a work table with a cutting mat and colored paper scraps cut neatly into halves and quarters; a bunch of balloons by the glass door. Warm wood, pastel colors, sunlight and sparkles. No people, no text or numbers. 16:9. [AVOID]
+파일 이름: bg_stationery.png
+
+■ 7-2. 문구점 사장님 (새 캐릭터) 필수
+유쾌하고 손재주 좋은 39살 여자 사장님. 별 탐정단 1기 ④번 친구예요. 사진 속 아이처럼 곱슬머리이고, 앞치마에 금빛 별 열쇠고리를 달고 있어요.
+[STYLE] Character design of a cheerful Korean stationery shop owner "Ms. Na", woman about 39 years old, curly shoulder-length brown hair, colorful striped scarf, mustard yellow sweater under a denim apron with pencils and scissors in the pocket, a gold star keychain hanging from the apron, holding a folded paper star, big bright smile. Full body, plain white background. [AVOID]
+파일 이름: fb_stationer.png
+
+■ 7-3. 문구점 사장님 얼굴 (기본 + 속상) 필수
+대화창 얼굴 두 가지.
+함께 첨부할 그림: 7-2 문구점 사장님 그림
+[STYLE] Use the attached image as the reference. Keep the exact same character design: same face, hair, clothes and colors. Two square 1:1 face-and-shoulders portraits of Ms. Na side by side: (1) big bright smile, (2) sad disappointed expression with drooping eyebrows. Plain white background. [AVOID]
+파일 이름: av_stationer.png, av_stationer_sad.png
+
+■ 7-4. 문구점 단서 물건 모음 필수
+한 장에 따로따로.
+[STYLE] Item sheet on a plain white background, six separate objects with space between them: (1) the left half of a large hanging mobile made of colorful folded paper stars, (2) the matching right half of the same mobile, (3) a square of yellow origami paper folded into quarters, (4) a pair of child safety scissors, (5) a spool of red ribbon, (6) a gold star keychain. Same lighting and style for all. [AVOID]
+파일 이름: items_stationery.png
+
+==== 7. 최종 사건 2 · 별 탐정단 1기를 찾아라 (공원 별빛 축제)
+사진 조각 셋과 경비 아저씨의 마지막 조각을 맞추면 옛날 사진이 완성돼요. 별빛 축제에서 동서남북 지도를 읽어 세 부스를 찾아가고, 사진 속 별 물건(머리핀, 책갈피, 열쇠고리)과 어른들을 맞춰 보면 빵집, 도서관, 문구점 사장님들이 바로 별 탐정단 1기 친구들! 30년 만에 다시 만나요. 학습: 방위(동서남북), 지도에서 길 찾기.
+
+■ 8-1. 공원 별빛 축제 배경 필수
+밤 장면이에요. 분수대 바닥에 그려진 큰 나침반과 네 방향 부스가 중요해요.
+[STYLE] Night background of a Korean neighborhood park during a cozy star light festival, seen from slightly above. In the center a round stone fountain with a big compass rose painted on the ground in front of it. Around it: on the left a festival booth with a striped coral awning and baskets of bread; at the back a booth with a blue awning and shelves of picture books; on the right a booth with a yellow awning decorated with paper star mobiles; in the front-left corner a small wooden stage with blank bunting. A wooden direction signpost with four blank arrows. Strings of warm lights and glowing paper star lanterns overhead, a big starry sky with the Milky Way. No people, no text or letters. 16:9. [AVOID]
+파일 이름: bg_festival.png
+
+■ 8-2. 30년 만의 다시 만남 필수
+마지막 감동 장면. 경비 아저씨와 세 친구가 완성된 옛날 사진을 함께 보며 웃는 모습. 하나와 친구들이 박수쳐요.
+함께 첨부할 그림: 경비 아저씨, 빵집·사서·문구점 사장님(5-2, 6-2, 7-2), 하나, 콩이, 친구들 그림
+[STYLE] Use the attached images as references for the characters. Heartwarming night scene at a star light festival in a park: the security guard and his three childhood friends — Ms. Oh the baker, Mr. Kang the librarian and Ms. Na the stationery shop owner — laughing together with teary happy eyes, holding a restored old sepia photograph of four children. Hana the girl detective and Kong the orange cat stand in front cheering, with Minji, Junho, Sua and Minjae clapping. Glowing paper star lanterns, string lights and golden sparkles. 16:9 horizontal. [AVOID]
+파일 이름: cg_reunion.png
+
+■ 8-3. 경비 아저씨: 눈물 글썽 감동 있으면 좋음
+옛 친구들을 알아보고 감동하는 얼굴. 없으면 기본 얼굴을 써요.
+함께 첨부할 그림: 경비 아저씨 그림
+[STYLE] Use the attached image as the reference. Keep the exact same character design: same face, hair, clothes and colors. Square 1:1 face-and-shoulders portrait of the security guard, deeply moved, eyes glistening with happy tears, gentle trembling smile. Plain white background. [AVOID]
+파일 이름: av_guard_moved.png
+
+■ 8-4. 네 사람의 새 단체 사진 있으면 좋음
+엔딩 화면 마지막 그림. 30년 전 사진과 똑같은 자세로 어른이 된 네 사람이 다시 찍는 사진.
+함께 첨부할 그림: 3-1 옛날 사진, 경비 아저씨와 세 사장님 그림, 하나, 콩이 그림
+[STYLE] Use the attached images as references for the characters. Bright modern photograph style: the security guard, Ms. Oh, Mr. Kang and Ms. Na stand side by side in the same order and pose as in the attached old photo, in front of the big old tree of the apartment complex, each showing their gold star item (star badge, star hairpin, star bookmark, star keychain). Hana and Kong peek in from the side holding up a camera. Warm sunset light, sparkles. 16:9 horizontal. [AVOID]
+파일 이름: cg_ending2.png
+
+==== 8. 파일 체크리스트
+번호파일 이름중요도쓰는 곳완료
+3-1 | photo_old.png | 필수 | 공통 | ☐ | 
+3-2 | bg_title2.png | 있으면 좋음 | 공통 | ☐ | 
+5-1 | bg_bakery.png | 필수 | 사건 5 | ☐ | 
+5-2 | fb_baker.png | 필수 | 사건 5 | ☐ | 
+5-3 | av_baker.png, av_baker_surprised.png | 필수 | 사건 5 | ☐ | 
+5-4 | fb_magpie.png | 필수 | 사건 5 | ☐ | 
+5-5 | cg_nest.png | 있으면 좋음 | 사건 5 | ☐ | 
+5-6 | items_bakery.png | 필수 | 사건 5 | ☐ | 
+6-1 | bg_library.png | 필수 | 사건 6 | ☐ | 
+6-2 | fb_librarian.png | 필수 | 사건 6 | ☐ | 
+6-3 | av_librarian.png, av_librarian_worried.png | 필수 | 사건 6 | ☐ | 
+6-4 | items_library.png | 필수 | 사건 6 | ☐ | 
+6-5 | cg_starbook.png | 있으면 좋음 | 사건 6 | ☐ | 
+7-1 | bg_stationery.png | 필수 | 사건 7 | ☐ | 
+7-2 | fb_stationer.png | 필수 | 사건 7 | ☐ | 
+7-3 | av_stationer.png, av_stationer_sad.png | 필수 | 사건 7 | ☐ | 
+7-4 | items_stationery.png | 필수 | 사건 7 | ☐ | 
+8-1 | bg_festival.png | 필수 | 최종 사건 2 | ☐ | 
+8-2 | cg_reunion.png | 필수 | 최종 사건 2 | ☐ | 
+8-3 | av_guard_moved.png | 있으면 좋음 | 최종 사건 2 | ☐ | 
+8-4 | cg_ending2.png | 있으면 좋음 | 최종 사건 2 | ☐ | 
+순서 추천: 3-1 옛날 사진 → 5장 빵집 그림들 (사건 5를 바로 꾸밀 수 있어요) → 6장 → 7장 → 8장. 새 캐릭터는 전신 그림을 먼저 만들고, 그 그림을 첨부해서 얼굴을 만들어 주세요.
+그림이 오기 전에도: 사건 5는 임시 그림으로 먼저 만들어 둘게요. 그림이 오면 바꿔 끼우기만 하면 돼요.
