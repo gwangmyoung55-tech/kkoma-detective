@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>꼬마탐정 하나</title>
-<meta name="claude:search" content="초등학교 2~3학년을 위한 태블릿용 탐정 추리 게임. 탐정 모자와 트렌치코트를 입은 여자 꼬마탐정 하나와 고양이 조수 콩이가 아파트 복도에서 단서를 찾고, 자로 길이 재기, 시계 읽기, 덧셈 문제를 풀어 용의자를 지워 가며 사라진 생일 케이크 사건을 해결한다. 사건마다 별 탐정이 숨긴 보물 지도 조각을 모아 최종 진실에 다가가는 이어지는 이야기. 애니메이션풍 일러스트의 어린이 교육용 미스터리 게임. 2장에서는 빵집, 도서관, 문구점 사건을 풀며 찢어진 옛날 사진 조각을 모아 경비 아저씨의 어린 시절 친구들을 찾는다. 3장에서는 어린이 박물관에 예고장을 보낸 괴도 달그림자를 쫓으며, 단서 합치기와 거짓말 찾기로 변장한 가짜를 밝혀낸다. 4장에서는 눈꽃 마을 어린이 탐정 대회에서 라이벌 탐정 은찬과 겨루며 발자국 순서와 증거 반박으로 사건을 푼다. 5장에서는 벚꽃 열차를 타고 좌석표를 맞추고 꽃 미로 지도에서 길을 찾고 저울 두 번으로 가짜 진주를 찾으며 수수께끼 쪽지의 주인을 찾는다. 성우 목소리로 대사를 읽어 주고, 녹음실에서 대사를 직접 녹음하거나 녹음 파일을 넣어 내 목소리로 바꿀 수도 있다.">
+<meta name="claude:search" content="초등학교 2~3학년을 위한 태블릿용 탐정 추리 게임. 탐정 모자와 트렌치코트를 입은 여자 꼬마탐정 하나와 고양이 조수 콩이가 아파트 복도에서 단서를 찾고, 자로 길이 재기, 시계 읽기, 덧셈 문제를 풀어 용의자를 지워 가며 사라진 생일 케이크 사건을 해결한다. 사건마다 별 탐정이 숨긴 보물 지도 조각을 모아 최종 진실에 다가가는 이어지는 이야기. 애니메이션풍 일러스트의 어린이 교육용 미스터리 게임. 2장에서는 빵집, 도서관, 문구점 사건을 풀며 찢어진 옛날 사진 조각을 모아 경비 아저씨의 어린 시절 친구들을 찾는다. 3장에서는 어린이 박물관에 예고장을 보낸 괴도 달그림자를 쫓으며, 단서 합치기와 거짓말 찾기로 변장한 가짜를 밝혀낸다. 4장에서는 눈꽃 마을 어린이 탐정 대회에서 라이벌 탐정 은찬과 겨루며 발자국 순서와 증거 반박으로 사건을 푼다. 5장에서는 벚꽃 열차를 타고 좌석표를 맞추고 꽃 미로 지도에서 길을 찾고 저울 두 번으로 가짜 진주를 찾고, 쪽지 세 장을 맞춰 30년 전 타임캡슐과 쪽지의 주인을 찾는다. 성우 목소리로 대사를 읽어 주고, 녹음실에서 대사를 직접 녹음하거나 녹음 파일을 넣어 내 목소리로 바꿀 수도 있다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -111,6 +111,8 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:3px}
 .bubble{position:absolute;top:5%;left:28%;right:28%;background:#fff;border:4px solid var(--navy);border-radius:28px;padding:14px 18px 12px;box-shadow:0 6px 0 rgba(20,29,60,.35);animation:pop .2s ease-out}
 .bubble::before{content:'';position:absolute;width:26px;height:26px;background:#fff;border:4px solid var(--navy);border-top:0;border-right:0;bottom:34%;left:-17px;transform:rotate(45deg)}
 .bubble.toR::before{left:auto;right:-17px;transform:rotate(-135deg)}
+/* 장면 그림에서 얼굴을 가리지 않도록 말풍선을 아래로 */
+@media (min-width:821px) and (orientation:landscape){.actors.low .bubble{top:auto;bottom:3%;left:18%;right:18%;padding-bottom:9px}.actors.low .bubble::before{display:none}.actors.low2 .bubble{left:64%;right:1.5%}}
 .bubble .nm{display:inline-block;margin:-30px 0 4px;padding:3px 14px;border-radius:999px;background:var(--coral);color:#fff;font-size:18px}
 .bubble.toR .nm{background:var(--navy2)}
 .bubble.star{background:#fff8e1;border-color:#b8862a}
@@ -241,6 +243,9 @@ h3.q{margin:8px 0 12px;text-align:center;font-weight:400;font-size:26px}
 .sbag{grid-column:2/4;font-style:normal;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;color:#a4506a}.sbag img{width:30px}.scar.ok .srw:last-child .sseat{background:#fff6d4;border-color:#f2b41f}
 @media (max-width:600px){.seatw{grid-template-columns:minmax(0,1fr)}}
 .mc.bd.nt img{width:96%}
+.pnotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}.pnote{background:#ffe3ea;border:3px solid #efb9c6;border-radius:14px;padding:9px 10px 11px;text-align:center;font-size:18px;line-height:1.35;color:#7a2f47;opacity:.55;word-break:keep-all}.pnote small{display:block;font-size:14px;color:#b0607a}.pnote b{display:block;font-weight:400;margin-top:5px;padding:3px 6px;border-radius:10px;background:#fff;color:#b8a990}.pnote.cur{opacity:1;border-color:#f2b41f;box-shadow:0 0 0 4px rgba(242,180,31,.35)}.pnote.ok{opacity:1}.pnote.ok b{background:#dff3d2;color:#3d6b22}.pspots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:600px){.pnotes{grid-template-columns:minmax(0,1fr)}.pspots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lkr{display:grid;grid-template-columns:repeat(6,54px);gap:6px;justify-content:center}.lkr span{height:58px;border-radius:7px;background:#b98a58;border:3px solid #7d5630;color:#fff6e2;display:grid;place-items:center;font-size:20px}.secq{text-align:center;font-size:44px;color:var(--navy2);padding:16px 0}.secq b{font-weight:400;color:#e8604f}
 .wg{max-width:520px;margin:0 auto}.wbeam svg{display:block;width:100%;margin-bottom:-14px}#wArm{transition:transform .4s}.wpans{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wpan{border:4px solid #c9973a;border-top-width:2px;border-radius:14px 14px 46px 46px;background:#fff4d8;min-height:92px;padding:4px 12px 12px;text-align:center;transition:transform .4s}.wpan small,.wtray small{display:block;font-size:14px;color:#8a6a34}.wpan>div,#wT{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 .wtray{margin-top:24px;border-radius:18px;background:#26366b;padding:6px 12px 12px;text-align:center;min-height:84px}.wtray small{color:#cfd8f5}.prl{width:48px;height:48px;border-radius:50%;border:2px solid #cfc6bb;background:radial-gradient(circle at 34% 30%,#fff 0 18%,#f6efe8 45%,#dccfc6 100%);font-size:20px;color:#5b4a3f;padding:0;box-shadow:0 2px 4px rgba(0,0,0,.25)}.prl.fake{background:radial-gradient(circle at 34% 30%,#fff 0 15%,#ffe1ec 45%,#f6a8c4 100%);border-color:#e0578a;box-shadow:0 0 0 5px rgba(242,180,31,.7)}
 .wlog{margin:10px auto 4px;max-width:520px;padding:0;list-style:none;text-align:center;font-size:17px;min-height:1.5em}.wlog i{font-style:normal;background:#f3ead6;border-radius:9px;padding:1px 9px;margin-right:9px;font-size:15px}.wlog b{font-weight:400;color:#c2405f;margin:0 6px}#okBtn[hidden]{display:none}
@@ -2060,9 +2065,105 @@ const CASES={
  accLead:'',reason:null,
  skills:f=>[['시각 더하기','1시 35분 + 25분 = 2시',1],['분수','9개를 3묶음으로 → 한 묶음은 3분의 1',1],['곱셈과 뺄셈','3 × 9 = 27, 27 - 26 = 1g',1],['나눗셈','24 ÷ 6 = 4봉지',1],['저울 추리','저울 두 번으로 가짜 진주 찾기',1],['수 비교','6 - 1 = 5개, 남은 것은 4개',1],['거울 글씨','왼쪽과 오른쪽이 바뀐 쪽지 읽기',1],['대칭 (보너스)',f.mirror?'하트는 거울에서도 똑같아요':'커다란 거울을 살펴보세요',f.mirror]],
  star:'세 번째 쪽지: 둥근 돌 옆을 파 보렴',
- mapP:'쪽지 세 장을 모두 모았어요! "기차가 마지막에 잠드는 곳, 가장 오래된 분홍 나무 아래, 둥근 돌 옆을 파 보렴." 쪽지를 남긴 사람은 누구일까요? (최종 사건은 곧 열려요!)',
+ mapP:'쪽지 세 장을 모두 모았어요! "기차가 마지막에 잠드는 곳, 가장 오래된 분홍 나무 아래, 둥근 돌 옆을 파 보렴." 쪽지를 남긴 사람은 누구일까요?',
  sub:'바닷가 등대 · 분수, 무게, 저울 추리',
  pre:['fb_doyun','fb_bom','fb_junho','fb_junho_sad','fb_sua_surprised','fb_minji','fb_rina','fb_eunchan','av_doyun_panic','av_bom_wink','av_junho_sad','it_pearls','it_balance','it_candy','it_shell','it_hmirror','it_snote']
+},
+20:{
+ title:'최종 사건 · 옛 역의 타임캡슐',bg:'img/bg_oldstation.jpg',aria:'해 질 녘 종점 옛 기차역',ch:5,final:1,accBtn:'쪽지 추리!',
+ hot:[['clock',[418,195,130,150]],['tree',[560,345,110,235]],['field',[1165,470,175,120]],['stone',[562,602,64,42]],
+  ['window',[140,350,150,250],SPARK(215,470)],['bell',[90,335,48,115],SPARK(114,392)],['locker',[300,422,142,205],SPARK(352,520)],['bag',[630,495,175,168],SPARK(712,575)],['train',[775,318,392,280],SPARK(1062,420)]],
+ need:['window','bag','locker','train'],culprit:'bom',
+ sus:[
+  {id:'doyun',who:'벚꽃 열차 승무원'},
+  {id:'eunchan',who:'3학년 · 은하 탐정단'},
+  {id:'rina',who:'3학년 · 별 탐정단 2기'},
+  {id:'bom',who:'벚꽃 열차 기관사'}],
+ clues:[
+  {k:'window',c:'아침 기록',t:'9시 50분에 벌써 의자 밑에 쪽지가 있었어요. 도윤 오빠는 10시에 왔어요'},
+  {k:'bag',c:'벚꽃 스티커',t:'도윤 오빠의 스티커 15장은 한 장도 쓰지 않은 새것이에요'},
+  {k:'locker',c:'30년 전 기차표',t:'쪽지는 30년 전 기차표 뒷면에 썼어요. 도윤 오빠는 22살이에요'},
+  {k:'train',c:'기관실 수첩',t:'봄 할머니는 30년 동안 이 열차를 운전했고, 열차 열쇠도 할머니만 가지고 있어요'},
+  {k:'bell',c:'보너스 역 종',t:'종점의 종은 1분 20초, 그러니까 80초 동안 울려요 (보너스)'}],
+ scripts:{
+  intro:[
+   ['doyun','종점, 옛 기차역입니다. 벚꽃 열차의 마지막 여행이 끝났습니다.'],
+   ['junho','어? 도윤이 형 가방에서 뭐가 떨어졌어. 벚꽃 스티커잖아!',{item:'stickers'}],
+   ['minjae','쪽지에 붙어 있던 스티커랑 똑같아! 그럼 쪽지를 남긴 사람은...?',{item:'snote'}],
+   ['doyun','아, 아니에요! 저는 쪽지를 쓰지 않았어요! 정말이에요!',{ex:'panic'}],
+   ['eunchan','그럼 왜 그렇게 숨기려고 해요? 점점 더 수상한데.',{ex:'pout'}],
+   ['hana','잠깐! 은찬아, 너도 누명을 쓴 적이 있잖아. 이번에도 증거로 확인하자.',{ex:'determined'}],
+   ['eunchan','...맞아. 그때 네가 증거로 나를 도와줬지. 이번엔 나도 도울게!',{ex:'laugh'}],
+   ['hana','쪽지가 가리키는 곳과 쪽지의 주인을 찾자. 마지막 사건, 출동!',{pose:'cheer'}]],
+  r_window:[['hana','쪽지는 9시 50분에 벌써 의자 밑에 있었어. 누가 아침 일찍 열차에 들어간 거야!',{pose:'note'}],['rina','우리가 역에 도착한 건 10시가 넘어서였어.']],
+  r_bag:[['hana','스티커가 한 장도 비어 있지 않아. 그런데 왜 숨기려고 하셨을까?',{ex:'thinking',item:'stickers'}],['doyun','그, 그건... 나중에 꼭 말할게요!',{ex:'panic'}]],
+  r_locker:[['hana','상자 속에 옛날 기차표 묶음이 있어! 쪽지의 종이와 똑같아.',{pose:'note',item:'rticket'}],['kong','30년 전 기차표래! 나는 아직 태어나지도 않았어. 야옹!']],
+  r_train:[['hana','봄 할머니는 30년 동안 이 열차를 운전하셨구나!',{pose:'note',item:'bomcap'}],['kong','할머니 모자에도 예쁜 벚꽃이 달려 있어. 야옹~']],
+  r_bell:[['hana','딩, 딩, 딩! 종소리가 정말 예뻐.',{ex:'happy'}],['kong','마지막 열차가 도착하면 울리는 종이래. 조금 쓸쓸하다. 야옹...']],
+  ready:[['hana','단서를 다 모았어! 먼저 쪽지 세 장이 가리키는 곳을 알아보자.',{item:'snote'}],['eunchan','그다음은 쪽지의 주인을 밝힐 차례야!',{ex:'laugh'}],['hana','위에 있는 <b>쪽지 추리!</b> 버튼을 눌러 보자.']],
+  end:[
+   ['hana','수수께끼 쪽지의 주인은... 봄 할머니, 바로 할머니예요!',{pose:'point',item:'bom'}],
+   ['bom','호호호! 들켰구나. 그래, 내가 쪽지를 남겼단다.',{ex:'wink'}],
+   ['bom','30년 전, 나는 처음 열차를 몰게 된 새내기 기관사였어. 첫날부터 소중한 시계를 잃어버려서 울고 있었지.'],
+   ['bom','그때 아홉 살 꼬마 탐정이 나타나서 시계를 찾아 줬단다. 가슴에 별 배지를 단 아이였어.'],
+   ['hana','별 배지를 단 꼬마 탐정이라면... 설마!',{ex:'surprised'}],
+   ['bom','우리는 이 나무 아래에 타임캡슐을 묻고 약속했어. 언젠가 새로운 꼬마 탐정들에게 찾게 해 주자고.'],
+   ['bom','오늘이 열차의 마지막 날이니, 그 약속을 꼭 지키고 싶었단다.',{ex:'tear'}],
+   ['hana','둥근 돌 옆을 파 보니... 나왔다! 30년 전 타임캡슐이에요!',{cg:'img/cg_capsule.jpg',low:2}],
+   ['kong','편지랑 사진이랑 반짝이는 배지가 들어 있어! 야옹!',{cg:'img/cg_capsule.jpg',low:2}],
+   ['star','"다음 꼬마 탐정에게. 이 편지를 찾았다면 너는 멋진 탐정이 틀림없어!"',{item:'oldletter'}],
+   ['star','"탐정에게 가장 중요한 건 친구를 믿고, 끝까지 진실을 찾는 마음이야. 이제 이 배지는 네 거야. - 별 탐정"',{item:'oldletter'}],
+   ['hana','이 글씨, 본 적 있어! 사진 속 남자아이도... 경비 아저씨야!',{ex:'surprised',item:'oldphoto'}],
+   ['guard','허허, 늦지 않게 왔구나! 봄 기관사님, 약속을 지켜 주셨군요.',{ex:'star'}],
+   ['mungchi','멍! 멍멍!'],
+   ['bom','어머나, 그 꼬마 탐정이 이렇게 컸구나. 정말 반갑다!'],
+   ['doyun','봄 할머니, 저도 드릴 게 있어요! 마지막 운행을 축하하는 카드예요. 이 스티커로 꾸미려고 했는데 들킬 뻔했어요!',{item:'stickers'}],
+   ['eunchan','그래서 가방을 꼭 안고 있었구나! 형, 의심해서 미안해요.'],
+   ['bom','도윤아, 고맙구나. 그리고 꼬마 탐정들, 너희에게는 명예 승무원 배지를 줄게!',{item:'abadge'}],
+   ['guard','자, 사진은 내가 찍어 주마. 모두 벚꽃 열차 앞에 모여라! 하나, 둘, 셋!',{cg:'img/cg_ending5.jpg',low:1}],
+   ['hana','벚꽃 열차야, 고마워! 오늘의 여행은 절대 잊지 않을게!',{cg:'img/cg_ending5.jpg',low:1}]]
+ },
+ pz:{
+  window:()=>ask({who:'hana',lead:'표 파는 곳에 아침 기록이 있어. "열차 청소는 9시 20분에 끝. 30분 뒤에 다시 보니 의자 밑에 분홍 쪽지가 있었음."',pic:clock(9,20),q:'의자 밑에서 쪽지를 본 시각은 언제일까요?',opts:['9시 30분','9시 50분','10시 20분'],ans:1,
+   hint:'20분에 30분을 더해 봐. 20 + 30은?',right:'맞아, 9시 50분! 아래에는 "승무원 도윤, 10시에 출근"이라고 적혀 있어.',btn:'단서 저장!',then:()=>{S.found.window=true;beep(1);afterFound('window')}}),
+  bag:()=>ask({who:'doyun',ex:'panic',lead:'이 스티커 한 묶음에는 벚꽃이 15장 있어요. 한번 세어 보세요. 저는 정말 쓰지 않았어요!',pic:'<img src="img/it_stickers.webp" alt="벚꽃 스티커 한 묶음" style="max-height:200px;display:block;margin:0 auto">',q:'쪽지 3장에 한 장씩 붙였다면 몇 장이 남아야 할까요?',opts:['12장','13장','15장'],ans:0,
+   hint:'처음 15장에서 쪽지에 붙인 3장을 빼 봐!',right:'맞아, 15 - 3 = 12장! 그런데 지금 세어 보니 15장이 그대로 있어.',btn:'단서 저장!',then:()=>{S.found.bag=true;beep(1);afterFound('bag')}}),
+  locker:()=>ask({who:'hana',lead:'낡은 사물함이 12칸 있어. 문에 이런 글이 붙어 있어. "비밀 상자는 12의 4분의 1번 칸에 있음."',pic:'<div class="lkr">'+Array.from({length:12},(_,i)=>`<span>${i+1}</span>`).join('')+'</div>',q:'비밀 상자가 있는 칸은 몇 번일까요?',opts:['3번','4번','6번'],ans:0,
+   hint:'12를 똑같이 4묶음으로 나눠 봐. 한 묶음은 몇 개일까?',right:'맞아, 12를 4로 나누면 3! 3번 칸에 옛날 기차표가 들어 있어.',btn:'단서 저장!',then:()=>{S.found.locker=true;beep(1);afterFound('locker')}}),
+  train:()=>ask({who:'hana',lead:'기관실에 봄 할머니의 수첩이 있어. "나는 30년 동안 이 열차를 하루에 4번씩 운전했다. 열쇠는 늘 내 주머니에."',pic:'<img src="img/it_bomcap.webp" alt="봄 할머니의 기관사 모자" style="max-height:170px;display:block;margin:0 auto">',q:'일주일 동안 매일 4번씩 운전하면 모두 몇 번일까요?',opts:['11번','24번','28번'],ans:2,
+   hint:'일주일은 7일이야. 4 × 7은?',right:'맞아, 4 × 7 = 28번! 할머니는 이 열차와 역을 누구보다 잘 아셔.',btn:'단서 저장!',then:()=>{S.found.train=true;beep(1);afterFound('train')}}),
+  bell:()=>ask({who:'hana',ex:'happy',lead:'역에 작은 종이 달려 있어. "마지막 열차가 도착하면 1분 20초 동안 종을 울립니다."',pic:'<div class="secq">1분 20초 = <b>?</b>초</div>',q:'1분 20초는 모두 몇 초일까요?',opts:['80초','100초','120초'],ans:0,
+   hint:'1분은 60초야. 60에 20을 더해 봐!',right:'맞아, 60 + 20 = 80초!',btn:'보너스 단서 저장!',then:()=>{S.found.bell=true;beep(1);afterFound('bell')}})
+ },
+ quick:{
+  clock:['hana','바늘이 10시 10분 조금 전에 멈춰 있어. 아주 오래전에 멈춘 시계인가 봐.','thinking'],
+  tree:['hana','이 역에서 가장 오래된 벚꽃 나무래. 정말 크고 멋지다!','surprised'],
+  field:['kong','노란 꽃밭이 노을에 반짝반짝해. 낮잠 자기 딱 좋겠다. 야옹~','wink'],
+  stone:['kong','동글동글한 돌이 있어! 파 보고 싶지만, 쪽지의 뜻부터 알아야겠지? 야옹!']
+ },
+ place:{
+  lead:'쪽지 세 장이 가리키는 곳은 어디일까? 색이 켜진 쪽지를 읽고, 알맞은 곳을 아래에서 골라요!',
+  notes:['기차가 마지막에 잠드는 곳','가장 오래된 분홍 나무 아래','둥근 돌 옆을 파 보렴'],
+  spots:[['등대','바닷가에서 불을 비춰요'],['큰 벚꽃 나무','역에서 가장 오래됐어요'],['둥근 돌','나무뿌리 옆에 있어요'],['종점 옛 기차역','열차가 마지막에 멈춰요'],['역 시계','바늘이 멈춰 있어요'],['분수대','물이 퐁퐁 솟아요']],
+  ans:[3,1,2],
+  hints:['기차의 여행이 끝나는 역을 뭐라고 했지? 도윤 오빠가 말해 줬어!','분홍 꽃이 피는 나무를 찾아봐. 역에서 가장 오래된 나무야.','나무 아래를 잘 살펴봐. 동글동글한 게 있었어!'],
+  wrong:'앗, 그곳은 쪽지의 말과 맞지 않아. 쪽지를 다시 읽어 봐!',
+  right:'알아냈어! 종점 옛 기차역, 큰 벚꽃 나무 아래, 둥근 돌 옆이야! 이제 쪽지의 주인을 밝히자.'},
+ defend:{clear:'doyun',cmsg:'도윤 오빠는 방금 증거로 쪽지의 주인이 아니라고 밝혔잖아!',lastBtn:'쪽지 주인 찾기',
+  rounds:[
+   {who:'junho',ex:'',text:'도윤이 형 가방에서 벚꽃 스티커가 나왔잖아! 쪽지에 붙은 거랑 똑같아!',q:'도윤 오빠가 그 스티커를 쓰지 않았다는 단서는?',ev:'bag',hint:'스티커를 쪽지 세 장에 붙였다면 몇 장이 남아야 했지?',wrong:'그 단서로는 스티커 이야기를 반박할 수 없어. 스티커의 수를 떠올려 봐!',right:'쪽지에 붙였다면 12장이 남아야 해. 그런데 15장이 그대로 있으니 도윤 오빠의 스티커가 아니야!'},
+   {who:'minjae',ex:'',text:'첫 번째 쪽지는 열차 의자 밑에 있었어. 승무원이니까 몰래 넣을 수 있었을 거야!',q:'도윤 오빠가 쪽지를 넣을 수 없었다는 단서는?',ev:'window',hint:'쪽지는 언제부터 있었지? 도윤 오빠는 몇 시에 왔을까?',wrong:'그 단서로는 쪽지를 언제 넣었는지 알 수 없어. 시각이 적힌 단서를 찾아봐!',right:'쪽지는 9시 50분에 벌써 있었어. 도윤 오빠는 10분 뒤인 10시에 왔으니까 넣을 수 없었지!'},
+   {who:'rina',ex:'',text:'그래도 쪽지가 나올 때마다 가까이에 있었잖아. 오래전부터 준비한 건 아닐까?',q:'쪽지가 도윤 오빠의 것이 아니라는 단서는?',ev:'locker',hint:'쪽지는 어떤 종이에 썼지? 도윤 오빠는 몇 살일까?',wrong:'그 단서로는 쪽지를 누가 준비했는지 알 수 없어. 쪽지의 종이를 떠올려 봐!',right:'쪽지는 30년 전 기차표에 썼어. 22살인 도윤 오빠는 그때 태어나지도 않았어! 승무원이라 늘 가까이 있었을 뿐이야.'}],
+  done:'세 가지 의심을 모두 반박했어!',
+  q:'30년 전 기차표를 가지고 있고, 아침 일찍 열차에 들어갈 수 있었던 사람. 쪽지의 주인은 누구일까요?',
+  qwrong:'30년 전에 이 역에 있었던 사람을 생각해 봐! 열차 열쇠를 가진 사람은 누구였지?',
+  right:'맞아! 30년 동안 열차를 운전하고, 열쇠를 가진 사람은 봄 할머니뿐이야!',btn:'할머니에게 말하자!'},
+ accLead:'',reason:null,
+ skills:f=>[['시각 더하기','9시 20분 + 30분 = 9시 50분',1],['뺄셈','15장 - 3장 = 12장',1],['분수','12의 4분의 1 = 3',1],['곱셈','4번 × 7일 = 28번',1],['쪽지 맞추기','쪽지 세 장으로 장소 찾기',1],['누명 벗기기','세 가지 의심을 증거로 반박',1],['분과 초 (보너스)',f.bell?'1분 20초 = 80초':'역의 작은 종을 찾아보세요',f.bell]],
+ star:'30년 전 타임캡슐을 찾았어요!',
+ mapP:'쪽지의 주인은 30년 전 별 탐정과 약속한 봄 할머니였어요. 타임캡슐 속에는 "다음 꼬마 탐정에게" 쓴 별 탐정의 편지와 옛 탐정 배지가 있었지요. 벚꽃 열차의 마지막 여행은 모두에게 가장 멋진 추억이 되었어요. 5장 「벚꽃 열차의 수수께끼 쪽지」 완결!',
+ sub:'옛 기차역 · 시각, 분수, 쪽지 맞추기',
+ pre:['fb_doyun','fb_bom','fb_eunchan','fb_rina','fb_junho','fb_minjae','fb_guard_star','fb_mungchi','cg_capsule','cg_ending5','av_doyun_panic','av_bom','av_bom_wink','av_bom_tear','av_eunchan_pout','av_eunchan_laugh','it_stickers','it_snote','it_rticket','it_bomcap','it_oldletter','it_oldphoto','it_abadge']
 }
 };
 const CH5=[[17,'사건 17. 벚꽃 열차의 텅 빈 도시락','th_traincar.jpg'],[18,'사건 18. 꽃 미로의 사라진 카메라','th_flowermaze.jpg'],[19,'사건 19. 등대 마을의 가짜 진주','th_lighthouse.jpg'],[20,'최종 사건. 옛 역의 타임캡슐','th_oldstation.jpg']];
@@ -2177,7 +2278,7 @@ function line(){
  $('#bName').textContent=CH[who].n;$('#bText').innerHTML=text;
  S.who=who;S.vk=`c${S.script==='prologue'?0:S.case}_${S.script}_${String(S.line+1).padStart(2,'0')}`;auto(text,who,S.vk);
  bub.style.animation='none';void bub.offsetWidth;bub.style.animation='';
- const cg=$('#cg');if(o.cg)cg.src=o.cg;$('#actors').classList.toggle('cgon',!!o.cg);
+ const cg=$('#cg');if(o.cg)cg.src=o.cg;$('#actors').classList.toggle('cgon',!!o.cg);$('#actors').classList.toggle('low',!!o.low);$('#actors').classList.toggle('low2',o.low===2);
  $('#actors').classList.add('on');$('#hint').classList.remove('on');$('#stage').classList.add('lock');
 }
 function runScript(n){S.script=n;S.line=0;line()}
@@ -2398,7 +2499,7 @@ function defendStep(i){
  $('#mb').querySelectorAll('.ev').forEach(b=>b.onclick=()=>{if(done)return;
   if(b.dataset.k!==B.ev){S.miss++;beep(0);b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');return fb(B.wrong,false)}
   done=true;b.classList.add('good');beep(1);const last=i===D.rounds.length-1;
-  fb(B.right+(last?' '+D.done:''),true,last?'진짜 범인 찾기':'다음 의심');$('#fbGo').onclick=()=>last?defendAsk():defendStep(i+1);
+  fb(B.right+(last?' '+D.done:''),true,last?(D.lastBtn||'진짜 범인 찾기'):'다음 의심');$('#fbGo').onclick=()=>last?defendAsk():defendStep(i+1);
  });
 }
 function defendAsk(){
@@ -2406,7 +2507,7 @@ function defendAsk(){
  modal(`<div class="lead"><div class="av sm">${face('hana','determined')}</div><p>${D.q}</p></div><div class="sus">${c.sus.map(x=>`<button class="scard" data-id="${x.id}"><div class="av">${face(x.id)}</div><b>${CH[x.id].n}</b><span>${x.who}</span></button>`).join('')}</div><div class="fb"></div>`);
  auto(D.q,'hana');
  $('#mb').querySelectorAll('.scard').forEach(b=>b.onclick=()=>{if(done)return;
-  if(b.dataset.id!==c.culprit){S.miss++;beep(0);b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');return fb(b.dataset.id==='eunchan'?'은찬은 방금 증거로 범인이 아니라고 밝혔잖아!':D.qwrong,false)}
+  if(b.dataset.id!==c.culprit){S.miss++;beep(0);b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');return fb(b.dataset.id===(D.clear||'eunchan')?(D.cmsg||'은찬은 방금 증거로 범인이 아니라고 밝혔잖아!'):D.qwrong,false)}
   done=true;beep(1);b.classList.add('got');fb(D.right,true,D.btn);$('#fbGo').onclick=()=>{closeM();runScript('end')};
  });
 }
@@ -2444,6 +2545,20 @@ function seatAsk(){
   if(b.dataset.id!==c.culprit){S.miss++;beep(0);b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');return fb(T.qwrong,false)}
   done=true;beep(1);b.classList.add('got');fb(T.ok,true,T.btn);$('#fbGo').onclick=()=>{closeM();runScript('end')};
  });
+}
+/* 쪽지 세 장이 가리키는 곳 맞추기, 끝나면 누명 벗기기로 */
+function placeStep(){
+ const c=C(),T=c.place;let i=0,hi=false;
+ modal(`<div class="lead"><div class="av sm">${face('hana','thinking')}</div><p>${T.lead}</p></div><div class="pnotes">${T.notes.map((n,k)=>`<div class="pnote"><small>${NOTE[k]} 쪽지</small>"${n}"<b>?</b></div>`).join('')}</div>
+ <div class="pspots">${T.spots.map(([n,d],k)=>`<button class="ev pspot" data-i="${k}"><b>${n}</b>${d}</button>`).join('')}</div>
+ <div class="row"><button class="ib" id="hintBtn">콩이 힌트</button><button class="ib" id="readBtn">읽어 주기</button></div><div class="fb"></div>`);
+ const M=$('#mb'),N=M.querySelectorAll('.pnote'),draw=()=>N.forEach((e,k)=>{e.classList.toggle('cur',k===i);e.classList.toggle('ok',k<i);if(k<i)e.querySelector('b').textContent=T.spots[T.ans[k]][0]});draw();
+ $('#hintBtn').onclick=()=>{if(i<T.notes.length)fb(T.hints[i],true)};
+ $('#readBtn').onclick=()=>say(T.lead+(i<T.notes.length?' '+T.notes[i]:''),'hana');
+ M.querySelectorAll('.pspot').forEach(b=>b.onclick=()=>{if(i>=T.notes.length||b.classList.contains('good'))return;
+  if(+b.dataset.i!==T.ans[i]){S.miss++;beep(0);b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');return fb(T.wrong,false)}
+  b.classList.add('good');beep(1);i++;draw();
+  if(i<T.notes.length)fb(`좋아! 다음 쪽지는 "${T.notes[i]}"야.`,true);else{fb(T.right,true,'다음');$('#fbGo').onclick=()=>defendStep(0)}});
 }
 /* 저울 추리: 가짜를 미리 정하지 않고, 남은 후보가 가장 많은 쪽으로 저울이 기운다. 그래서 두 번을 잘 써야만 하나로 좁혀진다 */
 function weighStep(){
@@ -2592,7 +2707,7 @@ function notebook(){
  modal(`<div class="nbhead"><img src="img/hana_note.webp" alt=""><h3>탐정 수첩</h3></div><div class="sus">${c.sus.map(s=>scard(s,'who',1)).join('')}</div><h4>찾은 단서</h4><ul class="cl">${c.clues.map(x=>`<li class="${S.found[x.k]?'on':''}">${S.found[x.k]?'✓ '+x.t:'??? 아직 못 찾았어요'}</li>`).join('')}</ul>`);
 }
 function accuse(){
- const c=C();if(c.lie)return lieStep();if(c.grid)return gridStep();if(c.tl)return tlStep();if(c.order)return orderStep();if(c.seat)return seatStep();if(c.route)return routeStep();if(c.weigh)return weighStep();if(c.truth)return rebutStep();if(c.cipher)return cipherStep();if(c.defend)return defendStep(0);
+ const c=C();if(c.lie)return lieStep();if(c.grid)return gridStep();if(c.tl)return tlStep();if(c.order)return orderStep();if(c.seat)return seatStep();if(c.route)return routeStep();if(c.weigh)return weighStep();if(c.truth)return rebutStep();if(c.cipher)return cipherStep();if(c.place)return placeStep();if(c.defend)return defendStep(0);
  modal(`<div class="lead"><div class="av sm">${face('hana','determined')}</div><p>${c.accLead}</p></div><div class="sus">${c.sus.map(s=>scard(s,'who').replace(' disabled','')).join('')}</div><div class="fb"></div>`);
  $('#mb').querySelectorAll('.scard').forEach(b=>b.onclick=()=>{
   const id=b.dataset.id;
