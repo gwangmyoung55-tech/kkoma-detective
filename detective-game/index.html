@@ -70,6 +70,11 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:3px}
 .vrow span{flex:1}.vrow em{font-style:normal;color:#fff;background:var(--good);border-radius:999px;padding:1px 10px;font-size:15px}
 .ib.on{background:var(--goldL);border-color:var(--gold)}
 .vhow{margin:0;padding-left:20px;font-size:17px;line-height:1.5}.vhow li{margin-bottom:6px}
+/* 전체화면 버튼 */
+.fsb{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:48px}.fsb[hidden]{display:none}.fsb svg{flex:none}
+.fsb .fi,.fsb.on .fo{display:none}.fsb.on .fi{display:inline}
+#title .fsb{position:absolute;top:14px;right:16px;z-index:2;background:rgba(29,43,85,.8);border-color:var(--gold);color:#fff}
+.bar .fsb{padding:6px 9px}
 /* game */
 #game.on{display:flex;flex-direction:column}
 .bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 14px;background:var(--navy);color:#fff;border-bottom:4px solid var(--gold)}
@@ -309,6 +314,7 @@ h3.q{margin:8px 0 12px;text-align:center;font-weight:400;font-size:26px}
 <body>
 
 <section id="title" class="screen on">
+ <button class="ib fsb" id="fsBtn" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="fo" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="fi" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>전체화면</span></button>
  <div class="tgrid">
   <div class="tart"><img class="hero" src="img/hana_stand.webp" alt="돋보기를 든 꼬마탐정 하나"></div>
   <div class="tside">
@@ -338,6 +344,7 @@ h3.q{margin:8px 0 12px;text-align:center;font-weight:400;font-size:26px}
   <div class="chips" id="chips"></div>
   <button class="ib" id="autoBtn">읽어 주기 켬</button>
   <button class="ib" id="voiceBtn2">목소리</button>
+  <button class="ib fsb" id="fsBtn2" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="fo" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="fi" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button>
   <button class="pill" id="noteBtn">탐정 수첩</button>
   <button class="pill" id="accBtn" disabled>범인 지목!</button>
  </header>
@@ -2440,6 +2447,13 @@ function studio(){
 $('#myBtn').onclick=studio;
 $('#voiceBtn').onclick=voiceMenu;$('#voiceBtn2').onclick=voiceMenu;
 $('#noteBtn').onclick=notebook;
+/* 전체화면: 지원하지 않는 기기에서는 버튼을 숨김 */
+{const D=document,R=D.documentElement,B=[$('#fsBtn'),$('#fsBtn2')],cur=()=>D.fullscreenElement||D.webkitFullscreenElement;
+const req=R.requestFullscreen||R.webkitRequestFullscreen,out=D.exitFullscreen||D.webkitExitFullscreen;
+const draw=()=>{const on=!!cur(),t=on?'전체화면 끄기':'전체화면';B.forEach(b=>{b.classList.toggle('on',on);b.setAttribute('aria-label',t);b.title=t});$('#fsBtn span').textContent=on?'작게 보기':'전체화면'};
+const fail=()=>{B.forEach(b=>b.hidden=true);modal('<h3>전체화면을 켤 수 없어요</h3><p class="vtip">이 화면에서는 전체화면이 안 돼요. 게임은 그대로 할 수 있어요!</p>')};
+if(req&&out&&(D.fullscreenEnabled||D.webkitFullscreenEnabled)){B.forEach(b=>{b.hidden=false;b.onclick=async()=>{const on=cur();try{await(on?out.call(D):req.call(R))}catch(e){if(!on)fail()}}});
+ D.addEventListener('fullscreenchange',draw);D.addEventListener('webkitfullscreenchange',draw);draw()}}
 $('#accBtn').onclick=()=>{if(count()===C().need.length)accuse()};
 $('#closeBtn').onclick=closeM;
 $('#homeBtn').onclick=()=>{closeM();show('title')};
